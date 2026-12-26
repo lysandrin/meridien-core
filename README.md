@@ -82,3 +82,8 @@ MIT. Implementation follows the FastAPI-boilerplate / Fastro lineage. Upstream l
 ## Maintainer
 
 [Anton Karas](https://github.com/antonkarasbiz) — full-stack, blockchain, and AI engineering.
+
+
+## About this project
+
+Meridien Core is an independent project developed under its own brand and roadmap. It is based on antonkarasbiz/FastAPI-boilerplate and remains available under the MIT License; see LICENSE.md for the original copyright notice. This project is not affiliated with or endorsed by the upstream author.
